@@ -36,8 +36,8 @@ nav a{text-decoration:none;padding:6px 0}
 nav a:hover{color:var(--acc)}
 .hero{display:grid;gap:clamp(24px,4vw,56px);padding:clamp(36px,7vw,88px) 0 clamp(40px,6vw,72px);grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}}
-.hero h1{font-size:clamp(38px,5.2vw,72px);line-height:1.15}
-.hero h1 span{display:block;white-space:nowrap}.hero h1 i{font-style:normal;color:var(--acc)}.hero h1 .aka{color:var(--acc)}
+.hero h1{font-size:clamp(30px,3.7vw,54px);line-height:1.15}@media(min-width:600px){.hero h1{white-space:nowrap}}
+.hero h1 i{font-style:normal;color:var(--acc)}.hero h1 .aka{color:var(--acc)}
 .hello{font-size:15px;color:var(--acc);margin-bottom:14px}
 .roles{list-style:none;padding:0;margin:26px 0 22px;display:grid;gap:4px}
 .roles li{font:200 clamp(22px,3vw,30px)/1.3 Jost,sans-serif;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
@@ -105,7 +105,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(
 <main>
 <div class="in hero">
   <div>
-    <h1><span>Masahiro Karube</span><span class="aka">: Maakun</span></h1>
+    <h1>Masahiro Karube <span class="aka">: Maakun</span></h1>
     <ul class="roles">
       <li>Film Director / Cinematographer <small>Masahiro Karube</small></li>
       <li>Dancer / Choreographer <small>Maakun</small></li>
