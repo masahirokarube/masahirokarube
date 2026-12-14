@@ -34,18 +34,26 @@ header.bar b{font-family:Jost,sans-serif;font-weight:300;font-size:18px;letter-s
 nav{display:flex;flex-wrap:wrap;gap:4px 22px;font:300 15px Jost,sans-serif;letter-spacing:.06em}
 nav a{text-decoration:none;padding:6px 0}
 nav a:hover{color:var(--acc)}
-.hero{display:grid;gap:clamp(24px,4vw,56px);padding:clamp(36px,7vw,88px) 0 clamp(40px,6vw,72px);grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}}
-.hero h1{font-size:clamp(30px,3.7vw,54px);line-height:1.15}@media(min-width:600px){.hero h1{white-space:nowrap}}
-.hero h1 i{font-style:normal;color:var(--acc)}.hero h1 .aka{color:var(--acc)}
 .hello{font-size:15px;color:var(--acc);margin-bottom:14px}
-.roles{list-style:none;padding:0;margin:26px 0 22px;display:grid;gap:4px}
-.roles li{font:200 clamp(22px,3vw,30px)/1.3 Jost,sans-serif;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
-.roles li small{font:300 13px "Zen Kaku Gothic New",sans-serif;color:var(--mute)}
-.roles li::before{content:"";width:22px;height:1px;background:var(--acc);flex:none;transform:translateY(-8px)}
-.lead{color:var(--mute);max-width:34em}
-.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.mosaic a:first-child{grid-column:span 2;grid-row:span 2}
+.top{padding:clamp(32px,6vw,72px) clamp(18px,4vw,44px) clamp(24px,4vw,40px)}
+.top h1{font-size:clamp(30px,4.4vw,60px);line-height:1.15}
+@media(min-width:600px){.top h1{white-space:nowrap}}
+.top h1 .aka{color:var(--acc)}
+.top .lead{margin:14px 0 0;color:var(--mute);max-width:40em}
+.duo{display:grid;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.face{display:flex;flex-direction:column;gap:6px;padding:clamp(28px,5vw,64px) clamp(18px,4vw,56px);text-decoration:none;color:inherit;position:relative;overflow:hidden}
+.face.film{background:var(--card)}
+.face.dance{background:var(--deep);color:var(--deepink)}
+.face .kicker{font:300 14px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.face .word{font:200 clamp(80px,13vw,180px)/.9 Jost,sans-serif;letter-spacing:-.01em;margin:4px 0 10px;transition:transform .6s ease}
+.face:hover .word{transform:translateX(8px)}
+.face .role{font:300 clamp(18px,2.2vw,24px)/1.3 Jost,sans-serif}
+.face .desc{font-size:14px;opacity:.75;max-width:30em;margin-bottom:18px}
+.face .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.face .go{margin-top:20px;font-size:14px;letter-spacing:.06em}
+.face .go::after{content:" →";color:var(--acc)}
+@media(prefers-reduced-motion:reduce){.face .word{transition:none}}
 .th{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--c,#3a342e);text-decoration:none;color:#fff;border-radius:6px}
 .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease,filter .7s;filter:saturate(.9)}
 .th:hover img{transform:scale(1.03);filter:saturate(1)}
@@ -103,23 +111,34 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(
 <header class="bar"><div class="in"><b>MASAHIRO KARUBE</b><nav aria-label="メニュー"><a href="#film">Film</a><a href="#dance">Dance</a><a href="#project">Project</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
 
 <main>
-<div class="in hero">
-  <div>
-    <h1>Masahiro Karube <span class="aka">: Maakun</span></h1>
-    <ul class="roles">
-      <li>Film Director / Cinematographer <small>Masahiro Karube</small></li>
-      <li>Dancer / Choreographer <small>Maakun</small></li>
-    </ul>
-    <p class="lead">東京を拠点に、踊る側と撮る側の両方に立つ映像作家。振付と構成を体で理解したカメラワークで、MV・ダンスビデオ・ブランドムービーを監督、撮影、編集、カラーグレーディングまで一貫して手がけます。</p>
-  </div>
-  <div class="mosaic" id="mosaic"></div>
+<div class="in top">
+  <h1>Masahiro Karube <span class="aka">: Maakun</span></h1>
+  <p class="lead">撮る人であり、踊る人。東京を拠点に、映像監督・撮影監督として、そしてダンサー・振付師として活動しています。</p>
+</div>
+<div class="duo">
+  <a class="face film" href="#film">
+    <span class="kicker">Masahiro Karube</span>
+    <span class="word">Film</span>
+    <span class="role">Film Director / Cinematographer</span>
+    <span class="desc">MV、ダンスビデオ、Web CM、ブランドムービー。監督・撮影・編集・カラーグレーディングまで一貫して。</span>
+    <span class="strip" id="stripF"></span>
+    <span class="go">映像作品を見る</span>
+  </a>
+  <a class="face dance" href="#dance">
+    <span class="kicker">Maakun</span>
+    <span class="word">Dance</span>
+    <span class="role">Dancer / Choreographer</span>
+    <span class="desc">Choreographyをベースに、アメリカ、ヨーロッパ、アジアなど世界各地でワークショップとショーケース。</span>
+    <span class="strip" id="stripD"></span>
+    <span class="go">ダンス作品を見る</span>
+  </a>
 </div>
 
 <div class="credits"><div class="in" id="credits"><em>Selected artists &amp; clients</em></div></div>
 
 <div class="in">
 <section id="film">
-  <h2>Film works</h2>
+  <h2>Film <span style="color:var(--acc)">— Masahiro Karube</span></h2>
   <p class="sub">監督作から撮影監督・カラリストとして参加した MV、アーティストのダンスビデオ、Web CM、ドキュメンタリーまで。役割で絞り込めます。</p>
   <div class="tabs" id="ftabs" role="group" aria-label="映像作品の絞り込み"></div>
   <div class="grid" id="fgrid"></div>
@@ -132,7 +151,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(
 <section id="dance">
   <div class="two">
     <div>
-      <h2>Dance<br>— Maakun</h2>
+      <h2>Dance<br><span style="color:var(--acc)">— Maakun</span></h2>
       <p class="sub">12歳で地元・群馬のスタジオでダンスを始め、Lockin'、Poppin'、Breakin' などのオールドスクール、ミドルスクールを学ぶ。現在は Choreography をベースに、世界各地でワークショップやショーケースを行っています。</p>
     </div>
     <dl class="facts">
@@ -260,14 +279,16 @@ const D=[
 ["iXzVDvRJPR0","Freestyle","cls"]
 ];
 const DC={all:"すべて",main:"作品",ws:"ワークショップ",cls:"クラス・フリースタイル"};
-const HERO=["f7jzSJXeaEA","0aVta1h7Ri0","1QRreDdmsn4","1zNefgK50xw","mRYVH5ZGdzo","2WdfTANPAE0","b6eJW2Q4ajc"];
+const HF=["f7jzSJXeaEA","0aVta1h7Ri0","1zNefgK50xw"],HD=["s0JM_mw_Bvk","g2YEG0c-BNY","B2uJT82tzKY"];
 const CREDITS=["GANMI","Aile The Shota","eill","BE:FIRST","Nissy","Hayate (Da-iCE)","INI STUDIO","YouNique","skelt","Blue Note Tokyo","MAISON SPECIAL","HARUTA","spelledit","SEPTENI RAPTURES","En Dance Studio"];
 const COUNTRIES=["アメリカ","ドイツ","オランダ","スペイン","メキシコ","ベトナム","シンガポール","中国","香港","韓国"];
 const TINT=["#2b2b2b","#3a1d17","#1d2a33","#30281a","#1f2b22","#2d1f30"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const thumb=(id,t,i,cap)=>`<a class="th" style="--c:${TINT[i%TINT.length]}" href="https://www.youtube.com/watch?v=${esc(id)}" aria-label="${esc(t)}(YouTubeで見る)"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">${cap?`<span class="cap">${esc(t)}</span>`:""}<span class="play" aria-hidden="true">▶</span></a>`;
 const all=Object.fromEntries(F.map(f=>[f[0],f[1]]));
-document.getElementById("mosaic").innerHTML=HERO.map((id,i)=>thumb(id,all[id],i,true)).join("");
+const still=(id,i)=>`<span class="th" style="--c:${TINT[i%TINT.length]}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"></span>`;
+document.getElementById("stripF").innerHTML=HF.map(still).join("");
+document.getElementById("stripD").innerHTML=HD.map((id,i)=>still(id,i+3)).join("");
 document.getElementById("credits").insertAdjacentHTML("beforeend",CREDITS.map(c=>`<span>${esc(c)}</span>`).join(""));
 document.getElementById("countries").innerHTML=COUNTRIES.map(c=>`<span>${c}</span>`).join("");
 function gallery(data,cats,tabsId,gridId,moreId,step){
