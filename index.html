@@ -182,8 +182,8 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(
   <p>こんなご依頼をお待ちしています。</p>
   <ul><li>MV・ダンスビデオの監督、撮影</li><li>撮影監督・カラーグレーディング</li><li>Web CM・ブランドムービー</li><li>ダンスワークショップ・ショーケース出演</li><li>お見積りのご相談</li></ul>
   <p class="sub">メール、または各SNSのメッセージからお気軽にご連絡ください。</p>
-  <a class="mail" href="mailto:masahirokarube.935@gmail.com">masahirokarube.935@gmail.com</a>
-  <div class="links"><a href="https://www.instagram.com/maakun_masahiro/">Instagram @maakun_masahiro</a><a href="https://twitter.com/maakun_masahiro">X @maakun_masahiro</a><a href="https://www.youtube.com/channel/UCyhBOUENjLoq8uJRb0DxcOQ">YouTube</a></div>
+  <a class="mail" id="mail" href="#contact">メールで問い合わせる</a>
+  <div class="links"><a href="https://www.instagram.com/maakun_masahiro/">Instagram @maakun_masahiro</a><a href="https://www.youtube.com/channel/UCyhBOUENjLoq8uJRb0DxcOQ">YouTube</a></div>
 </section>
 </div>
 </main>
@@ -286,6 +286,7 @@ function gallery(data,cats,tabsId,gridId,moreId,step){
 }
 gallery(F,FC,"ftabs","fgrid","fmore",12);
 gallery(D,DC,"dtabs","dgrid","dmore",6);
+const m=document.getElementById("mail");m.href="mailto:"+["masahirokarube.935","gmail.com"].join("@")+"?subject="+encodeURIComponent("お問い合わせ");
 }
 </script>
 </body>
