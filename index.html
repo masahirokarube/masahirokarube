@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masahiro Karube / Maakun | Dancer, Film Director, Cinematographer</title>
+<meta name="claude:search" content="東京拠点のダンサーMaakunであり、映像監督・撮影監督・カラリストのMasahiro Karubeの公式サイト。監督作、撮影・カラー担当作、アーティストのダンス映像、CM、ドキュメンタリー、ダンス作品とワークショップを役割別に絞り込んで見られる。温かみのある生成り色の背景に細い書体とテラコッタ色のアクセントを使った、落ち着いたポートフォリオ。">
+<meta name="description" content="Masahiro Karube / Maakun。東京を拠点に、ダンサー・映像監督・撮影監督(DoP / カラリスト)として活動。MV、ダンスビデオ、Web CM、ブランドムービーを監督・撮影・編集・カラーまで一貫して手がけます。">
+<meta property="og:title" content="Masahiro Karube / Maakun">
+<meta property="og:description" content="Dancer / Film Director / Cinematographer. Based in Tokyo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.masahirokarube.com/">
+<meta property="og:image" content="https://i.ytimg.com/vi/f7jzSJXeaEA/maxresdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#1a1816);--ink:light-dark(#2b2723,#ece6dd);--mute:light-dark(#7a7068,#a69c90);--line:light-dark(#2b272320,#ece6dd24);--acc:light-dark(#c0623a,#e08a5f);--card:light-dark(#ebe5dc,#24211e);--deep:light-dark(#2e2a26,#121110);--deepink:#efe8de}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.95 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;letter-spacing:.03em;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h1,h2,.big{font-family:Jost,"Zen Kaku Gothic New",sans-serif;font-weight:200;line-height:1.05;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(40px,7vw,72px);margin-bottom:14px}
+h3{margin:0;font-size:15px;font-weight:400;line-height:1.5;letter-spacing:.02em}
+p{margin:0 0 1.1em}
+b{font-weight:400}
+.in{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+header.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.bar .in{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+header.bar b{font-family:Jost,sans-serif;font-weight:300;font-size:18px;letter-spacing:.18em;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;font:300 15px Jost,sans-serif;letter-spacing:.06em}
+nav a{text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--acc)}
+.hero{display:grid;gap:clamp(24px,4vw,56px);padding:clamp(36px,7vw,88px) 0 clamp(40px,6vw,72px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}}
+.hero h1{font-size:clamp(60px,11vw,132px)}
+.hero h1 span{display:block}
+.hello{font-size:15px;color:var(--acc);margin-bottom:14px}
+.roles{list-style:none;padding:0;margin:26px 0 22px;display:grid;gap:4px}
+.roles li{font:200 clamp(22px,3vw,30px)/1.3 Jost,sans-serif;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.roles li small{font:300 13px "Zen Kaku Gothic New",sans-serif;color:var(--mute)}
+.roles li::before{content:"";width:22px;height:1px;background:var(--acc);flex:none;transform:translateY(-8px)}
+.lead{color:var(--mute);max-width:34em}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mosaic a:first-child{grid-column:span 2;grid-row:span 2}
+.th{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--c,#3a342e);text-decoration:none;color:#fff;border-radius:6px}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease,filter .7s;filter:saturate(.9)}
+.th:hover img{transform:scale(1.03);filter:saturate(1)}
+.th .cap{position:absolute;inset:auto 0 0 0;padding:30px 12px 9px;font-size:12px;line-height:1.4;background:linear-gradient(#0000,#000a)}
+.th .play{position:absolute;top:9px;right:9px;width:28px;height:28px;border-radius:50%;border:1px solid #fffc;display:grid;place-items:center;font-size:9px;background:#0003;backdrop-filter:blur(4px)}
+.credits{border-block:1px solid var(--line);padding:20px 0;font:300 clamp(15px,1.9vw,18px) Jost,"Zen Kaku Gothic New",sans-serif;letter-spacing:.04em}
+.credits .in{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline}
+.credits em{font:300 13px "Zen Kaku Gothic New",sans-serif;color:var(--mute);margin-right:6px;font-style:normal}
+section{padding:clamp(64px,10vw,120px) 0 0}
+.sub{color:var(--mute);max-width:42em;margin-bottom:30px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs button{font:inherit;font-size:14px;min-height:44px;padding:0 18px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;border-radius:99px}
+.tabs button:hover{border-color:var(--acc)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button span{opacity:.6;margin-left:6px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:30px 20px}
+.w h3{margin-top:12px}
+.w p{font-size:12px;color:var(--mute);margin:2px 0 0}
+.more{display:block;margin:36px auto 0;font:inherit;min-height:44px;padding:0 30px;border:1px solid currentColor;background:none;color:inherit;border-radius:99px;cursor:pointer}
+.more:hover{color:var(--acc)}
+.more[hidden]{display:none}
+.band{background:var(--deep);color:var(--deepink);margin-top:clamp(64px,10vw,120px);padding:clamp(56px,9vw,110px) 0}
+.band section{padding:0}
+.band .sub,.band .w p{color:#b8ad9f}
+.band .tabs button{color:var(--deepink);border-color:#efe8de33}
+.band .tabs button[aria-pressed=true]{background:#efe8de;color:#2e2a26;border-color:#efe8de}
+.two{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.facts{display:grid;gap:16px;margin:0}
+.facts div{border-top:1px solid color-mix(in srgb,currentColor 30%,transparent);padding-top:12px}
+.facts dt{font-size:12px;opacity:.7}
+.facts dd{margin:0;font-size:15px}
+.countries{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px!important}
+.countries span{border:1px solid color-mix(in srgb,currentColor 40%,transparent);border-radius:99px;padding:0 12px;font-size:13px}
+.aun{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);background:var(--card);padding:clamp(24px,5vw,56px);border-radius:10px}
+@media(min-width:860px){.aun{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
+.aun .big{font-size:clamp(80px,12vw,150px);color:var(--acc)}
+.note{margin-top:40px;padding:26px 28px;border-left:1px solid var(--acc);background:var(--card);border-radius:0 10px 10px 0;max-width:40em}
+.note b{display:block;font:300 13px Jost,sans-serif;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:99px;text-decoration:none;font-size:14px}
+.links a:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.contact{padding-bottom:clamp(64px,10vw,120px)}
+.contact .big{font-size:clamp(52px,10vw,120px);display:block;margin-bottom:20px}
+.contact ul{list-style:none;padding:0;margin:0 0 26px;display:flex;flex-wrap:wrap;gap:6px 22px}
+.contact li::before{content:"・";color:var(--acc)}
+.mail{display:inline-block;font:200 clamp(22px,4.2vw,44px)/1.3 Jost,sans-serif;text-decoration:none;border-bottom:1px solid var(--acc);overflow-wrap:anywhere;margin-bottom:10px}
+.mail:hover{color:var(--acc)}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.th img{transition:none}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="in"><b>MASAHIRO KARUBE</b><nav aria-label="メニュー"><a href="#film">Film</a><a href="#dance">Dance</a><a href="#project">Project</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+
+<main>
+<div class="in hero">
+  <div>
+    <p class="hello">Hello, this is Maakun.</p>
+    <h1><span>Masahiro</span><span>Karube</span></h1>
+    <ul class="roles">
+      <li>Dancer <small>Maakun 名義</small></li>
+      <li>Film Director <small>監督</small></li>
+      <li>Cinematographer <small>撮影監督 / カラリスト</small></li>
+    </ul>
+    <p class="lead">東京を拠点に、踊る側と撮る側の両方に立つ映像作家。振付と構成を体で理解したカメラワークで、MV・ダンスビデオ・ブランドムービーを監督、撮影、編集、カラーグレーディングまで一貫して手がけます。</p>
+  </div>
+  <div class="mosaic" id="mosaic"></div>
+</div>
+
+<div class="credits"><div class="in" id="credits"><em>Selected artists &amp; clients</em></div></div>
+
+<div class="in">
+<section id="film">
+  <h2>Film works</h2>
+  <p class="sub">監督作から撮影監督・カラリストとして参加した MV、アーティストのダンスビデオ、Web CM、ドキュメンタリーまで。役割で絞り込めます。</p>
+  <div class="tabs" id="ftabs" role="group" aria-label="映像作品の絞り込み"></div>
+  <div class="grid" id="fgrid"></div>
+  <button class="more" id="fmore">もっと見る</button>
+</section>
+</div>
+
+<div class="band">
+<div class="in">
+<section id="dance">
+  <div class="two">
+    <div>
+      <h2>Dance<br>— Maakun</h2>
+      <p class="sub">12歳で地元・群馬のスタジオでダンスを始め、Lockin'、Poppin'、Breakin' などのオールドスクール、ミドルスクールを学ぶ。現在は Choreography をベースに、世界各地でワークショップやショーケースを行っています。</p>
+    </div>
+    <dl class="facts">
+      <div><dt>ワークショップ・ショーケース</dt><dd class="countries" id="countries"></dd></div>
+      <div><dt>レギュラークラス</dt><dd>月曜 NOA DANCE ACADEMY 新宿校 20:30–21:50<br>火曜 En Dance Studio SCRAMBLE 21:15–22:30(itsuki and Maakun)</dd></div>
+    </dl>
+  </div>
+  <div class="tabs" id="dtabs" role="group" aria-label="ダンス作品の絞り込み" style="margin-top:40px"></div>
+  <div class="grid" id="dgrid"></div>
+  <button class="more" id="dmore">もっと見る</button>
+</section>
+</div>
+</div>
+
+<div class="in">
+<section id="project">
+  <h2>Project</h2>
+  <div class="aun">
+    <div><span class="big">aun</span><p style="color:var(--mute)">阿吽(あうん)</p></div>
+    <div>
+      <p>ダンサーのアートワークを届けるメディアチャンネル。ダンスビデオ制作、イベント企画、音楽、絵画など、ダンサーの多様な活動から、その考えや感じていることを発信します。</p>
+      <p style="color:var(--mute);font-size:14px">「阿」は口を開いて出す最初の音、「吽」は口を閉じて出す最後の音。万物の始まりと終わり、そして人と人との呼吸が合うことを表しています。</p>
+      <p style="margin-top:18px"><b>インタビュー「そして私はダンスビデオを撮った」</b><br>#01 O.S.M(GANMI)&amp; chikara「Easily」<br>#02 Rina Takizawa「20」</p>
+      <div class="links"><a href="https://www.youtube.com/channel/UC8TxG9FJ9COsSaUUXeSWM2A">aun YouTube</a><a href="https://www.instagram.com/aun_media/">Instagram @aun_media</a><a href="https://twitter.com/aun_media11">X @aun_media11</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="two">
+    <h2>About</h2>
+    <div>
+      <p>自分のダンスビデオを格好良く撮りたいという思いから映像に興味を持ち、間もなく自分以外を被写体として撮る楽しさを見出す。現在はアーティスト MV、企業 PV、Web CM、ライブ撮影、国内外のファッションやブランドのイメージビデオまで幅広く制作。</p>
+      <p>実写の質感とカラーグレーディングへのこだわりが強く、カラリストとしても制作現場に携わる。自身がダンサーであることから、ダンスコンテンツの撮影を特に得意とし、アーティストのダンスプラクティス動画や、ダンスを使った複雑な構成の1本撮りを数多く手がけています。</p>
+      <dl class="facts" style="margin-top:26px">
+        <div><dt>対応範囲</dt><dd>企画・監督 / 撮影(DoP)/ 編集 / カラーグレーディング</dd></div>
+        <div><dt>拠点</dt><dd>東京(国内・海外の撮影に対応)</dd></div>
+      </dl>
+      <div class="note"><b>OFF CAMERA</b>ダンスワークショップやショーケースのために、カメラを片手に…とはいかず、両手と背中に担いで世界各国を巡る。行った先々での出会いと景色を写真と映像に残しながら、ご当地のこだわりコーヒー焙煎店を巡るのが人生の至福。</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <span class="big">Contact</span>
+  <p>こんなご依頼をお待ちしています。</p>
+  <ul><li>MV・ダンスビデオの監督、撮影</li><li>撮影監督・カラーグレーディング</li><li>Web CM・ブランドムービー</li><li>ダンスワークショップ・ショーケース出演</li><li>お見積りのご相談</li></ul>
+  <p class="sub">メール、または各SNSのメッセージからお気軽にご連絡ください。</p>
+  <a class="mail" href="mailto:masahirokarube.935@gmail.com">masahirokarube.935@gmail.com</a>
+  <div class="links"><a href="https://www.instagram.com/maakun_masahiro/">Instagram @maakun_masahiro</a><a href="https://twitter.com/maakun_masahiro">X @maakun_masahiro</a><a href="https://www.youtube.com/channel/UCyhBOUENjLoq8uJRb0DxcOQ">YouTube</a></div>
+</section>
+</div>
+</main>
+<footer><div class="in">© 2026 Masahiro Karube / Maakun</div></footer>
+
+<script>
+{
+const F=[
+["uh6LtnwCBZQ","XinU / いつのまにか Music Video","dir"],
+["b6eJW2Q4ajc","[INI STUDIO] MASAYA - spacetime #1 -CAN YOU FEEL ME-","dir"],
+["1G0h4e_B1Os","罠(陷阱)Music Video","dir"],
+["9SYqOrwnDF8","無題","dir"],
+["Dy79Ys3aTgs","Beyond The Lines -Dance Video- (Prod. En Dance Studio)","dir"],
+["yQL1iIFGOVQ","Produced by 神﨑憲人 | Time Machine","dir"],
+["1zNefgK50xw","Hayate (Da-iCE) Wagic Hour Works Vol.9 - mabanua [Fade Away]","dir"],
+["Wks9PLBN2oM","The Same Man","dir"],
+["tq_bgeRGggM","「ワレバ」Official video","dop"],
+["mRYVH5ZGdzo","GANMI - BEST COMPLEX feat. RhymeTube, Akusa","dop"],
+["5smhcFPk0Yo","Crimson Crat Clan - King's Choice","dop"],
+["f7jzSJXeaEA","GANMI - AGE feat. Aile The Shota, eill","dop"],
+["ZgMuD5yPAVg","GANMI - KILIN","dop"],
+["onmQHs4fQTA","YouNique - 救い糸 (feat. まるり)","dop"],
+["pQZz7sJm5_o","GANMI - M.L.N.D feat. Aile The Shota","dop"],
+["vhwb-Azh8r0","skelt - 終天待ち","dop"],
+["t_eqUfKDz2c","「ワレバ」Official Choreography Video","artist"],
+["1QRreDdmsn4","Nissy(西島隆弘)「Get You Back」DANCE VIDEO \"Studio\" ver.","artist"],
+["0aVta1h7Ri0","BE:FIRST / Bye-Good-Bye -Dance Practice with Miyuki Oshima-","artist"],
+["6eXhb0yFRNk","eill | ただのギャル (Choreography Video)","artist"],
+["j8566FHsEFo","\"FOLLOW US\" OFFICIAL DANCE VIDEO","artist"],
+["sGJ1_-DzxBA","AI \"DREAM TOUR\" DANCER AUDITION 二次審査ドキュメンタリー","doc"],
+["NJSOMaBQ0pA","Pro-files vol.5 - Miyu × 宮川純","doc"],
+["5t-lsRFALLs","【舞台裏密着】SEPTENI RAPTURES 21-22 SEASON ROUND.8","doc"],
+["OUhMnC6GKbQ","Pro-files vol.4 - Miyu × NOBUKIYO","doc"],
+["1FanE2TmPwQ","Pro-files vol.3 - Miyu × 瑛人","doc"],
+["suiB9Oc8siQ","HARUTA for School「FIND MY BEST」竹下優名","cm"],
+["Fzjmktw6OR4","不登校支援サポート スダチ Image Video","cm"],
+["2WdfTANPAE0","spelledit 2022fw New Campaign in Tokyo","cm"],
+["rKAnrnRyhrI","紺金コーラ PV","cm"],
+["bcZ-eWf8Yzw","Blue Note Tokyo × En Dance Studio \"Chit Chat\"","cm"],
+["MEkw66rlvjw","MAISON SPECIAL 2021 WINTER SEASON MOVIE","cm"],
+["P1KkpxojbsY","MAISON SPECIAL 2021 SUMMER \"Tropical Rave\"","cm"],
+["0ZMKn755TVM","MAISON SPECIAL 2021 S/S \"EUPHORIC\"","cm"],
+["u7AnlDOsqKI","Piercing","dv"],
+["x5GP8S5Gil4","Heritage - わたしたちへ","dv"],
+["EUYAc4HcRAU","sora kumamoto Produce | カネコアヤノ - かみつきたい","dv"],
+["OHGDreOvkuM","sora kumamoto Choreography | childspot - get high","dv"],
+["jIH8hHPJbI0","lucid-día","dv"],
+["AifBNeLHlsE","untitled - 小袋成彬 E. Primavesi","dv"],
+["W4fUGI8vDWk","kooouya crew | EVERYBODY - Logic","dv"],
+["XmQ9V8nmwfw","ナイロンの糸 | 見空 Choreography","dv"],
+["yjZ275Ie3xQ","折坂悠太 - みーちゃん | 川合輝、稲毛佳子","dv"]
+];
+const FC={all:"すべて",dir:"監督",dop:"撮影監督・カラー",artist:"アーティストのダンス映像",dv:"ダンスビデオ(監督・撮影)",cm:"Web CM・ブランド",doc:"ドキュメンタリー"};
+const D=[
+["Wks9PLBN2oM","Choreography","main"],
+["vKy2a3Sg7u4","The Same Man","main"],
+["g2YEG0c-BNY","ヤッホー - LIBRO feat. 鎮座DOPENESS(itsuki and Maakun)","main"],
+["s0JM_mw_Bvk","The 1975 - Sincerity Is Scary(CJDA DANCE VIDEO No.17)","main"],
+["HMw_Y4TFzZg","Carry On(itsuki and masahiro)","main"],
+["InX4b5gCsQ4","洗脳(produced by Momo Koyama)","main"],
+["kaZhrpwF0jY","Masterclass at The Urban Dance Center - Garth \"The Mess\"","ws"],
+["B-a5crTBA_c","#FSDC2019 WORKSHOP - ITSUKI & MASAHIRO","ws"],
+["KgR5lGnhASk","#FSDC2019 WORKSHOP - ITSUKI & MASAHIRO PART2","ws"],
+["PP0royD0ATI","All Fired Up(Maakun and Itsuki)","ws"],
+["B2uJT82tzKY","Daniel Caesar - We Find Love(G.O.O.D. Fridays)","ws"],
+["UMJ_WGfjLJw","Winter Workshop Series | Daniel Caesar - We Find Love","ws"],
+["cp7Fa8CbEac","Pointless / Dune & Crayon & Ichon","cls"],
+["TeHpvt0BmJc","Senno / Awich feat. 鎮座DOPENESS","cls"],
+["zBwP29n5krw","湿った夜の儚き嵐 / MGF","cls"],
+["1kEqxIDzA7o","I Belong Here feat. 韻シスト / Rickie-G","cls"],
+["JsfHb6EWHxw","Wings / Flores","cls"],
+["jJKkuOkvlBs","All Around The World / Black Eyed Peas","cls"],
+["-irL8Sg8hAI","Miracle Love / Matt Corby","cls"],
+["qJf8ehUTjls","Feels So Good / HONNE","cls"],
+["iXzVDvRJPR0","Freestyle","cls"]
+];
+const DC={all:"すべて",main:"作品",ws:"ワークショップ",cls:"クラス・フリースタイル"};
+const HERO=["f7jzSJXeaEA","0aVta1h7Ri0","1QRreDdmsn4","1zNefgK50xw","mRYVH5ZGdzo","2WdfTANPAE0","b6eJW2Q4ajc"];
+const CREDITS=["GANMI","Aile The Shota","eill","BE:FIRST","Nissy","Hayate (Da-iCE)","INI STUDIO","YouNique","skelt","Blue Note Tokyo","MAISON SPECIAL","HARUTA","spelledit","SEPTENI RAPTURES","En Dance Studio"];
+const COUNTRIES=["アメリカ","ドイツ","オランダ","スペイン","メキシコ","ベトナム","シンガポール","中国","香港","韓国"];
+const TINT=["#2b2b2b","#3a1d17","#1d2a33","#30281a","#1f2b22","#2d1f30"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const thumb=(id,t,i,cap)=>`<a class="th" style="--c:${TINT[i%TINT.length]}" href="https://www.youtube.com/watch?v=${esc(id)}" aria-label="${esc(t)}(YouTubeで見る)"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">${cap?`<span class="cap">${esc(t)}</span>`:""}<span class="play" aria-hidden="true">▶</span></a>`;
+const all=Object.fromEntries(F.map(f=>[f[0],f[1]]));
+document.getElementById("mosaic").innerHTML=HERO.map((id,i)=>thumb(id,all[id],i,true)).join("");
+document.getElementById("credits").insertAdjacentHTML("beforeend",CREDITS.map(c=>`<span>${esc(c)}</span>`).join(""));
+document.getElementById("countries").innerHTML=COUNTRIES.map(c=>`<span>${c}</span>`).join("");
+function gallery(data,cats,tabsId,gridId,moreId,step){
+  const tabs=document.getElementById(tabsId),grid=document.getElementById(gridId),more=document.getElementById(moreId);
+  let cur="all",shown=step;
+  tabs.innerHTML=Object.entries(cats).map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k==="all"}">${v}<span>${k==="all"?data.length:data.filter(d=>d[2]===k).length}</span></button>`).join("");
+  function draw(){
+    const list=data.filter(d=>cur==="all"||d[2]===cur);
+    grid.innerHTML=list.slice(0,shown).map((d,i)=>`<article class="w">${thumb(d[0],d[1],i,false)}<h3>${esc(d[1])}</h3><p>${esc(cats[d[2]])}</p></article>`).join("");
+    more.hidden=list.length<=shown;
+  }
+  tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;shown=step;tabs.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+  more.addEventListener("click",()=>{shown+=step;draw()});
+  draw();
+}
+gallery(F,FC,"ftabs","fgrid","fmore",12);
+gallery(D,DC,"dtabs","dgrid","dmore",6);
+}
+</script>
+</body>
+</html>
